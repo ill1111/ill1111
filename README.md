@@ -4,6 +4,32 @@ I like building personal tools to solve everyday problems. Currently exploring P
 
 ---
 
+<p align="center">
+  <a href="https://github.com/ill1111">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Motion+designer+%26+3D+artist;Building+my+own+web+apps+%26+AI+tools;Creator+of+illogo" alt="Typing intro" />
+  </a>
+</p>
+
+## 📈 Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ill1111/ill1111/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ill1111/ill1111/output/github-snake.svg" />
+    <img alt="Contribution snake eating my commit graph" src="https://raw.githubusercontent.com/ill1111/ill1111/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ill1111&bg_color=0d1117&color=00E5FF&line=00E5FF&point=ffffff&area=true&area_color=00E5FF&hide_border=true&radius=8" alt="ill1111 activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ill1111&theme=dark&hide_border=true&background=0d1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="ill1111 GitHub streak" />
+</p>
+
+---
+
 **Motion Designer & Digital Artist** | **Exploring Developer Tools**
 
 I create compelling visuals through:
